@@ -131,16 +131,19 @@ elif select=="About":
     st.text("Prject Created by: TALHA ABBASI")
     st.success("end to end Streamlit data analysis Dashboar using python on cricinfo data for Circket Analysis")
 
-    url1 = "https://www.linkedin.com/in/talha-abbasi-7b1648403?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    
+   
 
-    url2 = "https://github.com/talhaabbasi537"
+    col1,col2,col3 , col4= st.columns(4)
 
-col1,col2,col3 , col4= st.columns(4)
+    with col1:
+        url1 = "https://www.linkedin.com/in/talha-abbasi-7b1648403?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+        
+        st.link_button("linkedin",url1)
+    with col2:
 
-with col1:
-    st.link_button("linkedin",url1)
-with col2:
-    st.link_button("github",url2)
+        url2 = "https://github.com/talhaabbasi537"
+        st.link_button("github",url2)
 
 
     
